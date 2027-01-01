@@ -16,6 +16,10 @@ concurrency:
 jobs:
   data-drift-monitoring:
     name: Evidently Data Drift Monitoring
+
+    env:
+      TICKETROUTER_API_URL: https://ticketrouter-api-zm4u.onrender.com/api/tickets
+
     runs-on: ubuntu-latest
     timeout-minutes: 20
 
